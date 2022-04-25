@@ -5,7 +5,7 @@ This page will go over the various versions of Epoxy, only listing the changes m
 # Added
 + Constant variables; can be declared using the "const" keyword. They cannot be modified or deleted using the "del" keyword
 # Fixed
-! Nothing
+! Issue with line numbers starting at 0. This could confuse some people
 # Removed
 - Nothing
 ```
