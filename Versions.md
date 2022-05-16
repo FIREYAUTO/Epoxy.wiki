@@ -1,5 +1,15 @@
 This page will go over the various versions of Epoxy, only listing the changes made to the language.
 
+# Version 1.2
+```diff
+# Added
++ Range operator ".."
+# Fixed
+! Nothing
+# Removed
+- Nothing
+```
+
 # Version 1.1
 ```diff
 # Added
