@@ -5,7 +5,7 @@ This page will go over the various versions of Epoxy, only listing the changes m
 # Added
 + Range operator ".."
 # Fixed
-! Nothing
+! Issue with the operation type-checking function saying "argument 0" or "argument 1" instead of "argument 1" or "argument 2"
 # Removed
 - Nothing
 ```
