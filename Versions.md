@@ -1,5 +1,15 @@
 This page will go over the various versions of Epoxy, only listing the changes made to the language.
 
+# Version 1.3
+```diff
+# Added
++ Expressional if statements for expressions, which allows you to do conditions for variable values.
+# Fixed
+! Nothing
+# Removed
+- Nothing
+```
+***
 # Version 1.2
 ```diff
 # Added
@@ -9,7 +19,7 @@ This page will go over the various versions of Epoxy, only listing the changes m
 # Removed
 - Nothing
 ```
-
+***
 # Version 1.1
 ```diff
 # Added
