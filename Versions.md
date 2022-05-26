@@ -5,7 +5,7 @@ This page will go over the various versions of Epoxy, only listing the changes m
 # Added
 + Expressional if statements for expressions, which allows you to do conditions for variable values.
 # Fixed
-! Nothing
+! Error regarding "Unexpected identifier =". "=" is not an identifier.
 # Removed
 - Nothing
 ```
