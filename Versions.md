@@ -4,6 +4,7 @@ This page will go over the various versions of Epoxy, only listing the changes m
 ```diff
 # Added
 + Expressional if statements for expressions, which allows you to do conditions for variable values.
++ New operator "=", the complex assignment operator. Read more about it in the readme.md file.
 # Fixed
 ! Error regarding "Unexpected identifier =". "=" is not an identifier.
 # Removed
