@@ -1,5 +1,17 @@
 This page will go over the various versions of Epoxy, only listing the changes made to the language.
 
+# Version 1.4
+```diff
+# Added
++ MCall operator "|", which allows you to call a function multiple times with different sets of arguments
++ Try/Catch statement, for error catching
++ A complex "do" keyword expression.
+# Fixed
+! Nothing
+# Removed
+- Nothing
+```
+***
 # Version 1.3
 ```diff
 # Added
